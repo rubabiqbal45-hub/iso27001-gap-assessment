@@ -36,3 +36,12 @@ Two of these gaps — vendor risk and business continuity — become the next tw
 ## Running it yourself
 
 Take 10–15 ISO 27001 Annex A control areas (access control, backup, logging, vendor management, incident response, etc.), and for each one, honestly assess a real or fictional organization: does it exist, is it consistent, is it actually enforced? Rate the status, assign a risk level independent of how easy the fix is, and sequence the fixes into a roadmap rather than just listing them.
+
+## 2022 Upgrade — Full Annex A + Statement of Applicability
+
+Added in this upgrade:
+- scope-and-context.md — ISMS scope, interested parties, context, legal/regulatory drivers
+- nnex-a-2022-matrix.md — all 93 ISO/IEC 27001:2022 Annex A controls (A.5 Organizational, A.6 People, A.7 Physical, A.8 Technological) with current state, gap, and priority
+- statement-of-applicability.md — all 93 controls with Applicable Y/N, justification, implementation status, and policy/evidence reference
+
+The original 12-control deep-dive remains as detailed assessment; the 93-control matrix provides full Annex A coverage.
