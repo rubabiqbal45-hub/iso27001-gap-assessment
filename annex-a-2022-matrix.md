@@ -1,4 +1,4 @@
-# ISO/IEC 27001:2022 Annex A — Current-State Matrix
+﻿# ISO/IEC 27001:2022 Annex A â€” Current-State Matrix
 
 | Control | Name | Category | Current State | Gap | Priority |
 |---|---|---|---|---|---|

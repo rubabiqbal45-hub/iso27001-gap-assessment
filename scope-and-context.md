@@ -1,7 +1,7 @@
-# ISO/IEC 27001:2022 — ISMS Scope & Context
+﻿# ISO/IEC 27001:2022 â€” ISMS Scope & Context
 
 ## Organization
-Brightloop — fictional 50-person B2B SaaS startup.
+Brightloop â€” fictional 50-person B2B SaaS startup.
 
 ## ISMS Scope
 The ISMS covers the Brightloop production SaaS platform, corporate IT,
@@ -25,3 +25,4 @@ source control, Google Workspace for email, and Slack for internal comms.
 - GDPR (EU personal data)
 - Customer contractual security obligations
 - SOC 2 expectations from enterprise customers
+

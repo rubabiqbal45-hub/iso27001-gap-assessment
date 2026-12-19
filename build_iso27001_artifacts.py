@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 CONTROLS = [
     # A.5 Organizational controls (37)
@@ -134,7 +134,7 @@ NA = {
 }
 
 POLICY_REF = {
-    "A.5.1": "Startup Security Policy Pack §Governance",
+    "A.5.1": "Startup Security Policy Pack Â§Governance",
     "A.5.10": "Acceptable Use Policy",
     "A.5.12": "Data Classification Policy",
     "A.5.15": "Access Control Policy",
@@ -154,16 +154,16 @@ def assessment_for(cid):
         return DEEP[cid]
     return (
         "Partially Implemented",
-        "Applicable to Brightloop’s 50-person SaaS environment; partially documented in the Policy Pack; operation and evidence not yet verified.",
+        "Applicable to Brightloopâ€™s 50-person SaaS environment; partially documented in the Policy Pack; operation and evidence not yet verified.",
         "Medium",
     )
 
 
 def write_scope():
-    content = """# ISO/IEC 27001:2022 — ISMS Scope & Context
+    content = """# ISO/IEC 27001:2022 â€” ISMS Scope & Context
 
 ## Organization
-Brightloop — fictional 50-person B2B SaaS startup.
+Brightloop â€” fictional 50-person B2B SaaS startup.
 
 ## ISMS Scope
 The ISMS covers the Brightloop production SaaS platform, corporate IT,
@@ -193,7 +193,7 @@ source control, Google Workspace for email, and Slack for internal comms.
 
 def write_matrix():
     lines = [
-        "# ISO/IEC 27001:2022 Annex A — Current-State Matrix",
+        "# ISO/IEC 27001:2022 Annex A â€” Current-State Matrix",
         "",
         "| Control | Name | Category | Current State | Gap | Priority |",
         "|---|---|---|---|---|---|",
@@ -214,7 +214,7 @@ def write_matrix():
 
 def write_soa():
     lines = [
-        "# Statement of Applicability (SoA) — ISO/IEC 27001:2022",
+        "# Statement of Applicability (SoA) â€” ISO/IEC 27001:2022",
         "",
         "| Control | Name | Applicable | Justification | Implementation status | Policy / evidence reference |",
         "|---|---|---|---|---|---|",
