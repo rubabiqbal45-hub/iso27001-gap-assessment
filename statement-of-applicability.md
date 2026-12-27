@@ -1,4 +1,15 @@
 ﻿# Statement of Applicability (SoA) â€” ISO/IEC 27001:2022
+| Field | Value |
+|---|---|
+| Document ID | BL-ISMS-SOA-001 |
+| Version | 1.0 |
+| Status | Approved (simulated Brightloop management sign-off) |
+| Prepared by | Ummerubab Muhammad Iqbal |
+| Approver | CISO / Management Representative (Brightloop) |
+| Approval date | 2026-12-27 |
+| Next review | 2027-03-31 |
+| Owner | CISO |
+| Classification | Internal |
 
 | Control | Name | Applicable | Justification | Implementation status | Policy / evidence reference |
 |---|---|---|---|---|---|
